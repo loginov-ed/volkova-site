@@ -96,9 +96,12 @@
     const foot = document.createElement('div');
     foot.className = 'review__foot';
     const who = document.createElement('span');
-    const name = document.createElement('strong');
-    name.textContent = r.author || 'Пациентка';
-    who.append(name, r.date ? ` · ${r.date}` : '');
+    if (r.author) {
+      const name = document.createElement('strong');
+      name.textContent = r.author;
+      who.append(name, r.date ? ' · ' : '');
+    }
+    who.append(r.date || '');
     const source = r.source || 'ПроДокторов';
     const src = document.createElement(r.url ? 'a' : 'span');
     src.className = 'review__src';
