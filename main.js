@@ -163,7 +163,7 @@
     update();
   });
 
-  /* ---------- Лайтбокс: фото с конференций и скриншоты чата ---------- */
+  /* ---------- Лайтбокс: фото с конференций ---------- */
   const dialog = $('.lightbox');
   const dialogImg = $('img', dialog);
   const counter = $('.lightbox__count', dialog);
